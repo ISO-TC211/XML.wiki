@@ -4,4 +4,4 @@ A new namespace URI structure was proposed during the ISO TC211 Meeting during J
 3) the namespace version number (i.e. 1.0)
 4) a date for a working version of the namespace (i.e. 2013-06-24)
 
-Thus, a complete namespace URI would be http://www.isotc211.org/namespace/mdb/1.0[/yyyy-mm-dd]
+Thus, a complete namespace URI for the mdv namespace is http://www.isotc211.org/namespace/mdb/1.0/yyyy-mm-dd while the namespace is being developed, and http://www.isotc211.org/namespace/mdb/1.0 once version 1.0 of the namespace is finalized. 
