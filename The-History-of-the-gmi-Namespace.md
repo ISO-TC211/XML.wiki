@@ -66,4 +66,5 @@ NGDC - spatialRepresentationType, resultFile, resultSpatialRepresentation, resul
 19115-3 - spatialRepresentationType, resultFile, resultSpatialRepresentation, resultContentDescription, resultFormat
 2010-07-30 - spatialRepresentationType, resultSpatialRepresentation, resultContentDescription, resultFormat, resultFile
 
-4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema 
+4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType).
+
