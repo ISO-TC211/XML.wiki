@@ -68,7 +68,11 @@ NGDC - spatialRepresentationType, resultFile, resultSpatialRepresentation, resul
 
 4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType). See [#32](../issues/32).
 
-##contentInformation - all differences covered in the overview.
+##contentInformation
+All differences covered in the overview.
 
 ##spatialRepresentationInformation
 1) **platformParameters** - The 2010-07-30 schema reintroduces the MI_Georeferenceable/platformParameters element that was removed in the NGDC schema in order to match 19115-2. This element also exists in 19115-3 which suggests that it is an error in the Harmonized Model.
+
+2) **MI_Georectified/geolocationIdentification** - The 2010-07-30 schemas reintroduces the MI_Georectified/geolocationIdentification element that was deleted from 19115-2. The transform should not include this element.
+
