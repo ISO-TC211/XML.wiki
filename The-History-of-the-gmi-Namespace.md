@@ -66,13 +66,16 @@ NGDC - spatialRepresentationType, resultFile, resultSpatialRepresentation, resul
 19115-3 - spatialRepresentationType, resultFile, resultSpatialRepresentation, resultContentDescription, resultFormat
 2010-07-30 - spatialRepresentationType, resultSpatialRepresentation, resultContentDescription, resultFormat, resultFile
 
-4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType). See [#32](../issues/32).
+4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType). See [Issue](../issues/32).
 
 ##contentInformation
 All differences covered in the overview.
 
 ##spatialRepresentationInformation
-1) **platformParameters** - The 2010-07-30 schema reintroduces the MI_Georeferenceable/platformParameters element that was removed in the NGDC schema in order to match 19115-2. This element also exists in 19115-3 which suggests that it is an error in the Harmonized Model.
+1) **platformParameters** - The 2010-07-30 schema reintroduces the MI_Georeferenceable/platformParameters element that was removed in the NGDC schema in order to match 19115-2. This element also exists in 19115-3 which suggests that it is an error in the Harmonized Model. See [Issue](../issues/33).
 
 2) **MI_Georectified/geolocationIdentification** - The 2010-07-30 schemas reintroduces the MI_Georectified/geolocationIdentification element that was deleted from 19115-2. The transform should not include this element.
 
+3) **MI_GCP/accuracyReport** - The MI_GCP/accuracyReport element that was removed from 19115-2 is back in 19115-3. This suggests that it is an error in the Harmonized Model. See [Issue](../issues/34).
+
+4) **AbstractMI_GeolocationInformation/qualityInfo** The AbstractMI_GeolocationInformation/qualityInfo element that was removed from 19115-2 is back in 19115-3. This suggests that it is an error in the Harmonized Model. See [Issue](../issues/35).
