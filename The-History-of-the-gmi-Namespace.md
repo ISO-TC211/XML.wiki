@@ -52,7 +52,7 @@ According to the documentation in these schemas, they were generated from the IS
 **maxOccurs** - Many of the differences between the 2010-07-30 schema and the NGDC schema involve the specification of a value for the maxOccurs attribute of the xs:element element. The 2010 schemas take advantage of the fact that the default value for this attribute is 1 and omits the attribute for cardinalities like [0..1]. In contrast, the NGDC schemas (derived from the 2008 schemas) include the maxOccurs="1" attribute. There is no "correct" approach here.
 
 ##dataQualityInformation
-1) **softwareReference cardinality** - The NGDC schema and 19115-3 schema have maxOccurs = "1". 19115-2 has maxOccurs = "unbounded". This is likely an error in the harmonized model.
+1) **softwareReference cardinality** - The NGDC schema and 19115-3 schema have maxOccurs = "1". 19115-2 has maxOccurs = "unbounded". This is likely an error in the harmonized model. See [#31](../issues/31).
 
 2) **LI_ProcessStep element ordering**
 * NGDC - processingInformation, output, report
@@ -66,5 +66,5 @@ NGDC - spatialRepresentationType, resultFile, resultSpatialRepresentation, resul
 19115-3 - spatialRepresentationType, resultFile, resultSpatialRepresentation, resultContentDescription, resultFormat
 2010-07-30 - spatialRepresentationType, resultSpatialRepresentation, resultContentDescription, resultFormat, resultFile
 
-4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType).
+4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema. The NGDC schema imports namespace="http://www.isotc211.org/2005/gmx" schemaLocation="../gmx/gmx.xsd" to get the definition of this type. 19115-3 defines this type in mdt but with a different child element (featureTypes gco:GenericName_PropertyType instead of fileFormat gmd:MD_Format_PropertyType). See [#32](../issues/32).
 
