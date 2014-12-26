@@ -55,8 +55,15 @@ According to the documentation in these schemas, they were generated from the IS
 1) **softwareReference cardinality** - The NGDC schema and 19115-3 schema have maxOccurs = "1". 19115-2 has maxOccurs = "unbounded". This is likely an error in the harmonized model.
 
 2) **LI_ProcessStep element ordering**
-* NGDC Schema - processingInformation, output, report
+* NGDC - processingInformation, output, report
 * 2010-07-30 - output, report, processingInformation
 * 19115-3 - processingInformation, report, output
 
 Logic (if applicable) would support the 19115-3 implementation and the transform from 19139 to 19115-3 should correct the order for either NGDC or 2010-07-30 instance documents.
+
+3) **QE_CoverageResult element ordering**
+NGDC - spatialRepresentationType, resultFile, resultSpatialRepresentation, resultContentDescription, resultFormat
+19115-3 - spatialRepresentationType, resultFile, resultSpatialRepresentation, resultContentDescription, resultFormat
+2010-07-30 - spatialRepresentationType, resultSpatialRepresentation, resultContentDescription, resultFormat, resultFile
+
+4) **MX_Datafile** - definition included in 2010-07-30/dataQualityInformation.xsd, not included in corresponding NGDC or 19115-3 schema 
