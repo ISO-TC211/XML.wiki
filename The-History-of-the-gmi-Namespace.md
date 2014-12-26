@@ -19,6 +19,14 @@ Three critical documents were created as ISO 19115-2 neared final status:
 
 * The NGDC Schema - 2009-04-30
 
+4) 19139-2 The XML Implementation Project Team initial meeting - 2011-05-23
+
+5) ISO/TC211 Doc. #3305 - Final text for TS, ISO/DTS 19139-2 (2012-03-26)
+
+5) ISO/TC211 Doc. #3307 - Internal note related to document N 3305 (2012-03-26)
+
+6) 19139-2 (Doc. #3411) Final Technical Specification - 2012-10-24
+
 # Initial Schemas
 The first schemas were created on April 4, 2008 at IGN, several months after the Draft International Standard was published. They include an initial comment that says "edited with XMLSpy v2005 rel. 3 U (http://www.altova.com) by STEPHANE BIDAULT (I.G.N/SAF/RECEPTIONS)" and documentation that says "This file was generated from ISO TC/211 UML class diagrams == 04-04-2008 17:12:48 ======".
 
@@ -29,6 +37,11 @@ The metadata group at NOAA's National Geophysical Data Center (NGDC) was working
 
 These corrections were added to the git repository in the branch NGDC-Fixes-to-19115-2.
 
+#ISO 19139-2 The XML Implementation
+Creation of the offical XML Implementation of 19115-2 (ISO 19139-2) started with a new work item proposal during 2010 and the final ISO Technical Specification was published during 2012. The final schemas were generated from ISO TC/211 UML class diagrams during July 2011. They include the statement "This file was generated from ISO TC/211 UML class diagrams == 07-30-2010 11:34:36 ======".
 
+These schemas are available from in the ISO TC211 schema repository at http://www.isotc211.org/2005/gmi. This directory was created during July 2011, a year after the schemas were created. The files were uploaded during March of 2012, at the same time as the release of the final text for 19139-2 (Doc. #3305) and an internal note (Doc. #3307) describing XMG responsibilities with respect to those schemas.
 
+According to the documentation in these schemas, they were generated from the ISO/TC/211 UML diagrams, but it is not clear exactly how this was done. Unfortunately, the order of the classes in this version of the schema is completely different from the order of the classes in the NGDC schema, making it difficult to identify specific differences. This order does not effect the performance of the schema, but it makes it difficult to understand the changes. In order to simplify this process, the order of the classes were changes in the Adjust-order branch of the 2010-07-30 directory in the repository.
+ 
 
