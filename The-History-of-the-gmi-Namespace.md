@@ -8,10 +8,15 @@ The date directories were created using the dates of the actual schema edits. Th
 
 # Document/Schema Timeline
 Three critical documents were created as ISO 19115-2 neared final status:
+
 1) The Final Committee Draft (Doc. # 2171) - 2007-03-08
+
 2) The Draft International Standard (Doc. # 2287) - 2007-09-19
+
     * The Initial Schema - 2008-04-04
+
 3) The International Standard (Doc. # 2492) - 2008-07-21
+
     * The NGDC Schema - 2009-04-30
 
 # Initial Schemas
