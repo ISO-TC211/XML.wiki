@@ -49,4 +49,14 @@ According to the documentation in these schemas, they were generated from the IS
 ## overview
 **schemaLocations** - The 2010-07-30 schemas use the PubliclyAvailableStandards/ISO_19139_Schemas repository for the gmd and gco namespaces while the NGDC schemas (derived from the 2008 schemas) use the isotc211/2005 repositories with relative links (e.g. ../gco/gco.xsd).
 
-**maxOccurs** - Many of the differences between the 2010-07-30 schema and the NGDC schema involve the specification of a value for the maxOccurs attribute of the xs:element element. The 2010 schemas take advantage of the fact that the default value for this attribute is 1 and omits the attribute for cardinalities like [0..1]. In contrast, the NGDC schemas (derived from the 2008 schemas) include the maxOccurs="1" attribute. There is no "correct" approach here. 
+**maxOccurs** - Many of the differences between the 2010-07-30 schema and the NGDC schema involve the specification of a value for the maxOccurs attribute of the xs:element element. The 2010 schemas take advantage of the fact that the default value for this attribute is 1 and omits the attribute for cardinalities like [0..1]. In contrast, the NGDC schemas (derived from the 2008 schemas) include the maxOccurs="1" attribute. There is no "correct" approach here.
+
+##dataQualityInformation
+1) **softwareReference cardinality** - The NGDC schema and 19115-3 schema have maxOccurs = "1". 19115-2 has maxOccurs = "unbounded". This is likely an error in the harmonized model.
+
+2) **LI_ProcessStep element ordering**
+* NGDC Schema - processingInformation, output, report
+* 2010-07-30 - output, report, processingInformation
+* 19115-3 - processingInformation, report, output
+
+Logic (if applicable) would support the 19115-3 implementation and the transform from 19139 to 19115-3 should correct the order for either NGDC or 2010-07-30 instance documents.
