@@ -25,6 +25,8 @@ Three critical documents were created as ISO 19115-2 neared final status:
 
 6) ISO/TC211 Doc. #3307 - Internal note related to document N 3305 (2012-03-26)
 
+* The ISO/TC211 Schema - http://www.isotc211.org/2005/gmi (2012-03-26)
+
 7) 19139-2 (Doc. #3411) Final Technical Specification - 2012-10-24
 
 # Initial Schemas
@@ -44,4 +46,3 @@ These schemas are available from in the ISO TC211 schema repository at http://ww
 
 According to the documentation in these schemas, they were generated from the ISO/TC/211 UML diagrams, but it is not clear exactly how this was done. Unfortunately, the order of the classes in this version of the schema is completely different from the order of the classes in the NGDC schema, making it difficult to identify specific differences. This order does not effect the performance of the schema, but it makes it difficult to understand the changes. In order to simplify this process, the order of the classes were changes in the Adjust-order branch of the 2010-07-30 directory in the repository.
  
-
