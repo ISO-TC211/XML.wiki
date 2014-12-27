@@ -79,3 +79,20 @@ All differences covered in the overview.
 3) **MI_GCP/accuracyReport** - The MI_GCP/accuracyReport element that was removed from 19115-2 is back in 19115-3. This suggests that it is an error in the Harmonized Model. See [Issue](../issues/34).
 
 4) **AbstractMI_GeolocationInformation/qualityInfo** The AbstractMI_GeolocationInformation/qualityInfo element that was removed from 19115-2 is back in 19115-3. This suggests that it is an error in the Harmonized Model. See [Issue](../issues/35).
+
+##acquisitionInformation
+**MI_Operation/identifier** -
+2010-07-30 has MI_Operation/identifier as an optional element but 19115-2 has is as required.
+
+**MI_Operation element order** -
+19115-3, NGDC - description, citation, identifier, status, type, parentOperation, childOperation, platform, objective, plan, significantEvent
+2010-07-30 -    description, citation, identifier, status, type, objective, plan, childOperation, significantEvent, platform
+
+**AcquisitionInformation element order** -
+NGDC - instrument, operation, platform, acquisitionPlan, objective, acquisitionRequirement
+2010-07-30 - acquisitionRequirement, objective, instrument, acquisitionPlan, operation, platform, environmentalConditions
+19115-3 - instrument, operation, platform, acquisitionPlan, objective, acquisitionRequirement, environmentalConditions
+
+**MI_EnvironmentalRecord** -
+2010-07-30 - includes MI_EnvironmentalRecord, as does 19115-3.
+NGDC - missing MI_EnvironmentalRecord.
