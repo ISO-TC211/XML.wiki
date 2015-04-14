@@ -1,5 +1,11 @@
 The MetaDataBase (mdb) Namespace defines the minimal mandatory concepts for ISO 19115-1 metadata records. It includes all mandatory elements for a resource that is not a service. The root element is mdb:MD_Metadata. There are four mandatory elements:
-/mdb:MD_Metadata/mdb:contact
-/mdb:MD_Metadata/mdb:dateInfo
-/mdb:MD_Metadata/mdb:identificationInfo/mri:MD_DataIdentification/mri:citation and
-/mdb:MD_Metadata/mdb:identificationInfo/mri:MD_DataIdentification/mri:abstract
+
+1. /mdb:MD_Metadata/mdb:contact
+
+1. /mdb:MD_Metadata/mdb:dateInfo
+
+1. /mdb:MD_Metadata/mdb:identificationInfo/mri:MD_DataIdentification/mri:citation and
+
+1. /mdb:MD_Metadata/mdb:identificationInfo/mri:MD_DataIdentification/mri:abstract
+
+A sample file for mdb is at http://standards.iso.org/19115/-3/mdb/1.0/mdb.xml.
