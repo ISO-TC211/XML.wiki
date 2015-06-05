@@ -96,3 +96,6 @@ NGDC - instrument, operation, platform, acquisitionPlan, objective, acquisitionR
 **MI_EnvironmentalRecord** -
 2010-07-30 - includes MI_EnvironmentalRecord, as does 19115-3.
 NGDC - missing MI_EnvironmentalRecord.
+
+#Standards.iso.org schema
+During early 2015 the absence of a reference to the gmx namespace in 19139-2 was noted along with the incorrect redefinition of gmx:MX_DataFile as gmi:MX_DataFile noted above. All of these problems, taken together, indicated that a new version of the gmi schema was required. The revisions included replacing the relative import paths (e.g. ../gco/gco.xsd) to other namespaces with the PubliclyAvailableStandards/ISO_19139_Schemas, adding the gmx import, and using the order of the UML. These revisions are now available at http://standards.iso.org/iso/19115/-2/gmi/1.0/.
