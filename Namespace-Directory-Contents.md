@@ -1,4 +1,12 @@
-This repository includes XML schemas and other supporting information for ISO Technical Committee 211 metadata standards. Each namespace has a namespace directory. The ISO TC211 XML namespace directories include:
+This repository includes XML schemas and other supporting information for ISO Technical Committee 211 metadata standards. Each namespace has a namespace directory. 
+
+The directory for version VN of the namespace xyz in part PN of standard NNNNN is located at http://standards.iso.org/iso/NNNNN/-PN/xyz/VN. For example:
+
+Version 1.0 of the mdb namespace from Part 3 of ISO 19115 is located at http://standards.iso.org/iso/19115/-3/mdb/1.0.
+
+Version 1.0 of the dqm namespace from Part 2 of ISO 19157 is located at http://standards.iso.org/iso/19157/-2/dqm/1.0.
+
+The ISO TC211 XML namespace directories include:
 
 1) Namespace Documentation (*.html) that includes summaries of the namespace and information about the schema location.
 
