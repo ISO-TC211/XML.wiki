@@ -8,6 +8,6 @@ The MetaDataBase (mdb) Namespace defines the minimal mandatory concepts for ISO 
 
 1. /mdb:MD_Metadata/mdb:identificationInfo/mri:MD_DataIdentification/mri:abstract
 
-The schema for the mdb namespace and other information is at http://standards.iso.org/19115/-3/mdb/1.0.
+The schema for the mdb namespace and other information is at http://standards.iso.org/iso/19115/-3/mdb/1.0.
 
-A sample file for mdb is at http://standards.iso.org/19115/-3/mdb/1.0/mdb.xml.
+A sample file for mdb is at http://standards.iso.org/iso/19115/-3/mdb/1.0/mdb.xml.
