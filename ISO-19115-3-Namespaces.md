@@ -1,4 +1,4 @@
-ISO 19115-3 introduces new namespaces in order to modularize the standard and support a variety of conformance classes with increasing breadth and capabilities. These namespaces are described schematically in the Figure below. More information is available in wiki pages in this wiki and in the [namespace directories](https://github.com/ISO-TC211/XML/wiki/Namespace-Directory-Contents).
+ISO 19115-3 introduces new namespaces in order to modularize the standard and support a variety of conformance classes with increasing breadth and capabilities. These namespaces are described schematically in the Figure below. More information is available in wiki pages in this wiki (listed below) and in the [namespace directories](https://github.com/ISO-TC211/XML/wiki/Namespace-Directory-Contents).
 
 * The [MetaDataBase (mdb)](https://github.com/ISO-TC211/XML/wiki/The-MetaDataBase-(mdb)-Namespace) Namespace
 * The [Metadata for Data and Services (mds)](https://github.com/ISO-TC211/XML/wiki/Metadata-for-Data-and-Services-(mds)-Namespace) Namespace
