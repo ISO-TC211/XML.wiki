@@ -4,7 +4,7 @@ Metadata tools support different use cases with different requirements and diffe
 
 More information is available in wiki pages in this wiki (listed below) and in the [namespace directories](https://github.com/ISO-TC211/XML/wiki/Namespace-Directory-Contents).
 
-* The [MetaDataBase (mdb)](https://github.com/ISO-TC211/XML/wiki/The-MetaDataBase-(mdb)-Conformance-Class) Conformance Class
+* The [MetaDataBase (mdb)](https://github.com/ISO-TC211/XML/wiki/MetaDataBase-(mdb)-Conformance-Class) Conformance Class
 * The [Metadata for Data and Services (mds)](https://github.com/ISO-TC211/XML/wiki/Metadata-for-Data-and-Services-(mds)-Conformance-Class) Conformance Class
 * The [Metadata with Geospatial Common Extensions (md1)](https://github.com/ISO-TC211/XML/wiki/Metadata-with-Geospatial-Common-Extensions-(md1)-Conformance-Class) Conformance Class
 * The [Metadata with Extended Schema (md2)](https://github.com/ISO-TC211/XML/wiki/Metadata-with-Extended-Schema-(md2)-Conformance-Class) Conformance Class
