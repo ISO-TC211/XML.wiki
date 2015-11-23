@@ -1,4 +1,4 @@
-This repository includes XML schemas and other supporting information for ISO Technical Committee 211 metadata standards. Each namespace has a namespace directory. 
+This repository includes XML schemas and other supporting information for ISO Technical Committee 211 metadata standards. A [summary](http://standards.iso.org/iso/19115/resources/namespaceSummary.html) of the namespaces is available and each namespace has a namespace directory. 
 
 The directory for version VN of the namespace xyz in part PN of standard NNNNN is located at http://standards.iso.org/iso/NNNNN/-PN/xyz/VN. For example:
 
