@@ -1,6 +1,6 @@
 # 19139 Schema
 ## gsr
-The gar schema is hosted at http://www.isotc211.org/2005/gsr. It imports gco and gml and defines one object:
+The gsr schema is hosted at http://www.isotc211.org/2005/gsr. It imports gco and gml and defines one object:
 * SC_CRS_PropertyType
 
 **This is now defined in the gmw namespace** (gmlWrapperTypes2014.xsd) so references to gar can be replaced with gmw.
