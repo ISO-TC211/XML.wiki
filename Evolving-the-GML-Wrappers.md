@@ -3,7 +3,7 @@
 The gsr schema is hosted at http://www.isotc211.org/2005/gsr. It imports gco and gml and defines one object:
 * SC_CRS_PropertyType
 
-**This is now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0/gmlWrapperTypes2014.xsd) so references to gar can be replaced with gmw.
+**This is now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0) in the file gmlWrapperTypes2014.xsd,  so references to gar can be replaced with gmw.
 Done in extent.xsd
 Searching standards.iso.org for ISO_19139_Schemas/gsr yields no results.
 
@@ -12,7 +12,7 @@ The gss schema is hosted at http://standards.iso.org/ittf/PubliclyAvailableStand
 * GM_Point_PropertyType and
 * GM_Object_PropertyType
 
-**These are now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0/gmlWrapperTypes2014.xsd) so references to gss can be replaced with gmw.
+**These are now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0) in the file gmlWrapperTypes2014.xsd, so references to gss can be replaced with gmw.
 Done in acquisitionInformationImagery.xsd, spatialRepresentation.xsd, and spatialRepresentationImagery.xsd
 Searching standards.iso.org for PubliclyAvailableStandards/ISO_19139_Schemas/gss/gss.xsd yields no results.
 
@@ -21,7 +21,7 @@ The gts schema is hosted at http://standards.iso.org/ittf/PubliclyAvailableStand
 * TM_Primitive_PropertyType and
 * TM_PeriodDuration
 
-**These are now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0/gmlWrapperTypes2014.xsd) so references to gts can be replaced with gmw.
+**These are now defined in the gmw namespace** (http://standards.iso.org/iso/19115/-3/gmw/1.0) in the file gmlWrapperTypes2014.xsd, so references to gts can be replaced with gmw.
 Done in extent.xsd, maintenance.xsd, distribution.xsd, lineage.xsd and identification.xsd
 Searching standards.iso.org for ISO_19139_Schemas/gts yields no results.
 
