@@ -53,10 +53,10 @@ The cat:CT_CodelistCatalogue representations of the codelists are also available
 ## Legacy code lists:
 Legacy codelists exist in several locations. The Table below shows the status of those codelists. The most recent versions of these codelists have been moved to http://standards.iso.org/iso/19139/resources/codelist
 
-Location  | http://www.isotc211.org/2005/resources/Codelist/ | http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO\_19139\_Schemas/resources/codelist/
+http://www.isotc211.org/2005/resources/Codelist/ | http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO\_19139\_Schemas/resources/codelist/
 ------------- | ------------- | -------------
-   | ML_gmxCodelists.xml | ML_gmxCodelists.xml (edits made 2012-07-13)
-   | gmxCodelists.xml (edits made 2008-09-11) | gmxCodelists.xml (edits made 2008-09-11, 2012-07-13)
-   |  gmiCodelists.xml (created 2007-07-07, includes all MI_* code lists from ISO 19139-2) | tcCodelists.xml (created 2012-07-13, includes TC_AggregationType)
+ML_gmxCodelists.xml | ML_gmxCodelists.xml (edits made 2012-07-13)
+gmxCodelists.xml (edits made 2008-09-11) | gmxCodelists.xml (edits made 2008-09-11, 2012-07-13)
+gmiCodelists.xml (created 2007-07-07, includes all MI_* code lists from ISO 19139-2) | tcCodelists.xml (created 2012-07-13, includes TC_AggregationType)
 
 Codelists that were located at http://standards.iso.org/iso/19139/resources/codelist/ were inadvertently removed in the process of moving new schemas onto the standards.iso.org repository. They were replaced with the most up-to-date content from http://www.isotc211.org/2005/resources/Codelist/ and http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO\_19139\_Schemas/resources/codelist/ on January 27, 2016.
