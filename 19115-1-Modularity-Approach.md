@@ -3,4 +3,22 @@ As we developed the new XML schemas for ISO 19115-3 we used a new approach to im
 # Case 1: LE_Processing and SV_Parameter
 We are adding a LE_ProcessParameter to the LE_Processing class so that parameters used in a LE_ProcessStep can be described. In order to do this we are reusing the concept of a SV_Parameter from the src namespace. This is an optional property in another namespace, time for modularity.
 
-1. Move SV_Parameter to the common class namespace
+1. Move SV_Parameter to the common class namespace (mcc)
+This namespace holds empty abstract types that are referenced by the namespaces that include the property in order to make it possible to import mcc (a small namespace with just abstract objects) instead of src (a big namespace with lots of stuff). the abstract object looks like:
+  <!-- Abstract SV_ServiceParameter added as part of ISO 19115-2 Revision 2017-01 -->
+  <element abstract="true" name="Abstract_Parameter" substitutionGroup="gco:AbstractObject"
+     type="mcc:Abstract_Parameter_Type"/>
+  <complexType abstract="true" name="Abstract_Parameter_Type">
+    <complexContent>
+      <extension base="gco:AbstractObject_Type">
+        <sequence/>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="Abstract_Parameter_PropertyType">
+    <sequence minOccurs="0">
+      <element ref="mcc:Abstract_Parameter"/>
+    </sequence>
+    <attributeGroup ref="gco:ObjectReference"/>
+    <attribute ref="gco:nilReason"/>
+  </complexType>
