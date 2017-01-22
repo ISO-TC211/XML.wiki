@@ -105,5 +105,5 @@ Changing the definition of SV_Parameter to
 ```
 is valid in the schema, but the XML is not valid because the srv:elements (srv:name, direction, ...) are not valid. This is because the LE_ProcessParameter extends the mcc:Abstract_Parameter_Type and these elements are defined in the srv namespace (not mcc).
 
-
+I think this means that the SV_Parameter definition needs to be moved to mcc/commonClasses.xsd. Which will change the namespace in the service section of the metadata.
 
