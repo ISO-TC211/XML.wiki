@@ -3,7 +3,7 @@ As we developed the new XML schemas for ISO 19115-3 we used a new approach to im
 # Case 1: LE_Processing and SV_Parameter
 We are adding a LE_ProcessParameter to the LE_Processing class so that parameters used in a LE_ProcessStep can be described. In order to do this we are reusing the concept of a SV_Parameter from the src namespace. This is an optional property in another namespace, time for modularity.
 
-1. Move SV_Parameter to the common class namespace (mcc)
+## 1. Move SV_Parameter to the common class namespace (mcc)
 This namespace holds empty abstract types that are referenced by the namespaces that include the property in order to make it possible to import mcc (a small namespace with just abstract objects) instead of src (a big namespace with lots of stuff). the abstract object looks like:
 
 ```
@@ -25,3 +25,35 @@ This namespace holds empty abstract types that are referenced by the namespaces 
       <attribute ref="gco:nilReason"/>
     </complexType>
 ```
+
+## 2. Adjust srv namespace
+The substitution group for the SV_Parameter element needs to be changed to mcc:Abstract_Parameter_Type, i.e. from
+```
+<element name="SV_Parameter" substitutionGroup="gco:AbstractObject" type="srv:SV_Parameter_Type">
+  <annotation>
+    <documentation>parameter information</documentation>
+  </annotation>
+</element>
+<complexType name="SV_Parameter_Type">
+  <complexContent>
+    <extension base="gco:AbstractObject_Type">
+      <sequence>...
+  </complexContent>
+</complexType>
+```
+to
+```
+  <element name="SV_Parameter" substitutionGroup="mcc:Abstract_Parameter" type="srv:SV_Parameter_Type">
+    <annotation>
+      <documentation>parameter information</documentation>
+    </annotation>
+  </element>
+  <complexType name="SV_Parameter_Type">
+    <complexContent>
+      <extension base="mcc:Abstract_Parameter_Type">
+      <sequence>...
+  </complexContent>
+</complexType>
+```
+
+
