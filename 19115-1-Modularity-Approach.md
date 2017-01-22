@@ -56,4 +56,38 @@ to
 </complexType>
 ```
 
+At this point, the SV_Parameter at 
+/mdb:MD_Metadata/mdb:identificationInfo/srv:SV_ServiceIdentification/srv:containsOperations/srv:SV_OperationMetadata/srv:parameter/srv:SV_Parameter is valid.
 
+##3. Adjust the mrl namespace (i.e. lineageImagery.xsd)
+The new LE_ProcessParameter class is an extension of srv:SV_Parameter. This needs to be changed to eliminate the dependence between mrl and srv expressed as the import of the srv namespace into lineageImagery.xsd (<import namespace="http://standards.iso.org/iso/19115/-3/srv/2.1" schemaLocation="../../../../19115/-3/srv/2.1/srv.xsd"/>)
+
+The original looks like:
+```
+<element name="LE_ProcessParameter" substitutionGroup="gco:AbstractObject" type="mrl:LE_ProcessParameter_Type">
+</element>
+<complexType name="LE_ProcessParameter_Type">
+  <complexContent>
+    <extension base="srv:SV_Parameter_Type">
+      <sequence>...</sequence>
+    </extension>
+  </complexContent>
+</complexType>
+'''
+and
+```
+<mrl:parameter>
+    <mrl:LE_ProcessParameter>
+        <srv:name/>
+        <srv:direction/>
+        <srv:optionality/>
+        <srv:repeatability/>
+        <mrl:valueType/>
+        <mrl:value/>
+        <mrl:resource>
+            <mrl:LE_Source/>
+        </mrl:resource>
+    </mrl:LE_ProcessParameter>
+</mrl:parameter>
+```
+is valid XML
