@@ -73,7 +73,7 @@ The original looks like:
     </extension>
   </complexContent>
 </complexType>
-'''
+```
 and
 ```
 <mrl:parameter>
