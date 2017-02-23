@@ -2,4 +2,5 @@ This repository contains XML schema and related documents for the [ISO TC211](ht
 
 Note: Working versions are **not final schemas** for these standards but may be suitable for initial testing and familiarization. They are provided here to support those kinds of use cases without any expectation for persistence.
 
+## Recent Changes
 There are a number of (mostly small) changes being proposed for ISO 19115-2, 19115-1, and 19157 conceptual models. These changes are listed as issues in the 19115-2 Milestone (https://github.com/ISO-TC211/XML/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A%2219115-2%20Revision%22%20). These changes have been working their way into the schemas in a branch called **19115-2-Revisions**. The URL for this branch is https://github.com/ISO-TC211/XML/tree/19115-2-Revisions. Please contact thabermann@hdfgroup.org if you have questions, problems, or contributions.
