@@ -43,7 +43,7 @@ I'd suggest rather than extending SV\_Parameter (admittedly a nice generic param
 3. **Figure 2** - MI\_Instrument needs sensor? MI_Sensor is not in the diagram.
 4. **MI\_RangeElementDescription** - This class is used to define missing values associated with datasets. The way MI\_ContentInformation is defined, this information is attached at a very high level in the model - to MD\CoverageDescription. This means that all attributeGroups and attributes included in a MD\CoverageDescription must have the same fill values. This is an unfortunate restriction that makes the model difficult to implement. it would be more effective to allow connections of MI_RangeElementDescriptions to MD_SampleDimensions as well.
 
-##ISO 19115-1 Ammendment
+##ISO 19115-1 Amendment
 ###CI\_Party
 1. Add partyIdentifier: MD\_Identifier [0..*]
 
