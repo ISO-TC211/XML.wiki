@@ -4,3 +4,5 @@ Note: Working versions are **not final schemas** for these standards but may be 
 
 ## Recent Changes
 There are a number of (mostly small) changes being proposed for ISO 19115-2, 19115-1, and 19157 conceptual models. These changes are listed as issues in the 19115-2 Milestone (https://github.com/ISO-TC211/XML/issues?utf8=%E2%9C%93&q=is%3Aissue%20milestone%3A%2219115-2%20Revision%22%20). These changes have been working their way into the schemas in a branch called **19115-2-Revisions**. The URL for this branch is https://github.com/ISO-TC211/XML/tree/19115-2-Revisions. Please contact thabermann@hdfgroup.org if you have questions, problems, or contributions.
+
+See https://github.com/ISO-TC211/XML/wiki/Schema-Updates for more information.
