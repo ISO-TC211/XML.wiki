@@ -17,9 +17,12 @@ Several problems were identified in the cat codelists:
         </cat:definition>
     </cat:CT_CodelistValue>
 </cat:cat:codeEntry>
+
+```
+
 2) The identifier/@codeSpace attributes were not very specific, i.e. "isotc211"
 3) The cat:name and cat:description elements were missing from the cat:codeEntry elements.
-```
+
 The HTML description of these codelists in http://standards.iso.org/iso/19115/resources/Codelist/cat/codelists.html was also improved.
 
 ### GML Codelists
