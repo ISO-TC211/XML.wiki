@@ -92,6 +92,7 @@ The cat:CT_CodelistCatalogue representations of the codelists are also available
 Legacy codelists exist in several locations. The Table below shows the status of those codelists. The most recent versions of these codelists have been moved to http://standards.iso.org/iso/19139/resources/codelist
 
 http://www.isotc211.org/2005/resources/Codelist/ | http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO\_19139\_Schemas/resources/codelist/
+
 ------------- | ------------- | -------------
 ML_gmxCodelists.xml | ML_gmxCodelists.xml (edits made 2012-07-13)
 gmxCodelists.xml (edits made 2008-09-11) | gmxCodelists.xml (edits made 2008-09-11, 2012-07-13)
