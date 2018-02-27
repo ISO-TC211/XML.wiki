@@ -53,4 +53,4 @@ I'd suggest rather than extending SV\_Parameter (admittedly a nice generic param
 1. Add scope: MD_Scope [0..1]
 
 ### MD\_ContentInfo
-1. Add a rangeElementDescription to the MD\_SampleDimension
+1. Add rangeElementDescription:MI_RangeElementDescription [0..*] to MD_SampleDimension
