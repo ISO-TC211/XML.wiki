@@ -51,3 +51,6 @@ I'd suggest rather than extending SV\_Parameter (admittedly a nice generic param
 
 ### MD\_SpatialRepresentation
 1. Add scope: MD_Scope [0..1]
+
+### MD\_ContentInfo
+1. Add a rangeElementDescription to the MD\_SampleDimension
