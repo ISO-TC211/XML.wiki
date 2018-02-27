@@ -34,7 +34,7 @@ During the development of ISO 19115-3, we created a new namespace titled [Metada
 
 ### LE_Processing
 1. add otherProperty, otherPropertyType
-1. add LE_ProcessParameter - **See question below**.
+1. add LE_ProcessParameter
 
 ### Questions
 1. **MI\_RangeElementDescription** - This class is used to define missing values associated with datasets. The way MI\_ContentInformation is defined, this information is attached at a very high level in the model - to MD\_CoverageDescription. This means that all attributeGroups and attributes included in a MD\_CoverageDescription must have the same fill values. This is an unfortunate restriction that makes the model difficult to implement. it would be more effective to allow connections of MI_RangeElementDescriptions to MD_SampleDimensions as well.
