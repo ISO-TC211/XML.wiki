@@ -37,13 +37,7 @@ During the development of ISO 19115-3, we created a new namespace titled [Metada
 1. add LE_ProcessParameter - **See question below**.
 
 ### Questions
-1. **Change MI_Platform/citation to [0..1]???** The citation role was originally 0..*. The new document shows it as 0..1. I am not sure there is a good reason to limit the number of citations to 1. This seems like a typo.
-2. **LE\_ProcessStep/LE\_Processing/softwareReference** went from [0..*] to [0..1]. Seems like a typo.
-3. **Figure 2** - MI\_Instrument needs sensor? MI_Sensor is not in the diagram.
-4. **LE_ProcessParameter** - The initial approach implemented this as an extension of SV\_Parameter. Steve Richard had the following comment: Currently LE\_ProcessParameter is a subtype of SV\_Parameter, which introduces a dependency between Extended Lineage Information and ServiceInformation. If you look for 'parameter' in the full TC211 UML model, there are at least 15 'parameter' classes defined in 10 standards, so people have felt free to create local parameter classes specific to particular models.
-I'd suggest rather than extending SV\_Parameter (admittedly a nice generic parameter type definition) and having to deal with the dependency, define the LE_ProcessParameter class in the Extended Lineage Information package (would have to define a local 'parameter direction' enumeration as well). I don't see any particular benefit in reusing the definition in ServiceInformation.
-4. **MI\_RangeElementDescription** - This class is used to define missing values associated with datasets. The way MI\_ContentInformation is defined, this information is attached at a very high level in the model - to MD\_CoverageDescription. This means that all attributeGroups and attributes included in a MD\_CoverageDescription must have the same fill values. This is an unfortunate restriction that makes the model difficult to implement. it would be more effective to allow connections of MI_RangeElementDescriptions to MD_SampleDimensions as well. __This was done as part of the 19115-1 Revision.__
-5. **MI_Band/sensor** - We added a sensor role to MI\_Band as MI\_Sensor which is now an extension of MI\_Instrument. If we made this instrument/MI_Instrument, then it could be an Instrument or a sensor.
+1. **MI\_RangeElementDescription** - This class is used to define missing values associated with datasets. The way MI\_ContentInformation is defined, this information is attached at a very high level in the model - to MD\_CoverageDescription. This means that all attributeGroups and attributes included in a MD\_CoverageDescription must have the same fill values. This is an unfortunate restriction that makes the model difficult to implement. it would be more effective to allow connections of MI_RangeElementDescriptions to MD_SampleDimensions as well.
 
 ## ISO 19115-1 Amendment
 ### CI\_Party
