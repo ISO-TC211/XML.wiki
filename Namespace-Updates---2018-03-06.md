@@ -1,4 +1,3 @@
-# Namespace Updates
 This page reviews the workflow used to update namespace directories for standards.iso.org after all of the schema files are in place. The steps are:  
 1. Update namespace information file  
 2. Update namespace summary table (html)  
