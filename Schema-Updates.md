@@ -28,7 +28,6 @@ During the development of ISO 19115-3, we created a new namespace titled [Metada
 
 ### MI_Instrument
 2. Add otherProperty, otherPropertyType
-1. Add content
 1. Add history
 2. Add sensor
 
