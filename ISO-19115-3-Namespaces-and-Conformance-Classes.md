@@ -16,4 +16,4 @@ More information is available in wiki pages in this wiki (listed below) and in t
 * The [Metadata Application (mda)](https://github.com/ISO-TC211/XML/wiki/Metadata-Application-(mda)-Conformance-Class) Conformance Class
 * The [Metadata for Data Transfer (mdt)](https://github.com/ISO-TC211/XML/wiki/Metadata-for-Data-Transfer-(mdt)-Conformance-Class) Conformance Class
 
-![ISO 19115-3 Namespaces](https://github.com/ISO-TC211/XML/blob/master/standards.iso.org/19115/resources/namespaceInformationAndTools/metadataCapabilitiesAndNamespaces.png)
+![ISO 19115-3 Namespaces](https://github.com/ISO-TC211/XML/blob/master/standards.iso.org/iso/19115/resources/namespaceInformationAndTools/metadataCapabilitiesAndNamespaces.png)
